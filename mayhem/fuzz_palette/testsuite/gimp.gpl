@@ -1,0 +1,8 @@
+GIMP Palette
+Name: Test
+Columns: 4
+#
+  0   0   0	Black
+255   0   0	Red
+ 12 200  77 Green-ish name
+255 255 255

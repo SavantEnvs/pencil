@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE PencilVectorImage>
+<image type="vector">
+<curve width="2" variableWidth="true" feather="1" invisible="false" filled="true" colourNumber="1" originX="0" originY="0" originPressure="1">
+<segment c1x="10" c1y="0" c2x="20" c2y="10" vx="30" vy="30" pressure="0.5"/>
+<segment c1x="30" c1y="40" c2x="10" c2y="40" vx="0" vy="0" pressure="1"/>
+</curve>
+<curve width="1" variableWidth="false" invisible="false" filled="false" colourNumber="3" originX="-20" originY="5" originPressure="1">
+<segment c1x="-10" c1y="5" c2x="0" c2y="15" vx="5" vy="20" pressure="1"/>
+</curve>
+<area colourNumber="2" filled="1">
+<vertex curve="0" vertex="0"/>
+<vertex curve="0" vertex="1"/>
+<vertex curve="0" vertex="2"/>
+</area>
+</image>
